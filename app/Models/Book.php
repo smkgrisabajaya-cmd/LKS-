@@ -6,14 +6,17 @@ use Illuminate\Database\Eloquent\Model;
 
 class Book extends Model
 {
-    protected $fillable=[
+    protected $fillable = [
         'title',
         'stock',
         'author'
     ];
 
-    public function book()
+
+    public function loanBooks()
     {
-        $this->hasMany(Book::class);
+        return $this->hasMany(Loan::class,'book_id');
     }
 }
+
+

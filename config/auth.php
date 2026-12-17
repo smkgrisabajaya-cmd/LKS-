@@ -43,11 +43,11 @@ return [
             'provider' => 'AuthApiModel'
         ],
     ],
-
+    
     'providers' => [
         'AuthApiModel' => [
             'driver' => 'eloquent',
-            'model' => App\Models\AuthApiModel::class,
+            'model' => App\Models\AuthWeb::class,
         ],
     ],
 

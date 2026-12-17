@@ -48,10 +48,6 @@ class User extends Authenticatable
         ];
     }
 
-    public function loans()
-    {
-        return $this->hasMany(Loan::class);
-    }
-
+    
 
 }

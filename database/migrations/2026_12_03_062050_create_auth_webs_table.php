@@ -11,11 +11,12 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('AuthApi', function (Blueprint $table) {
+        Schema::create('auth_webs', function (Blueprint $table) {
             $table->id();
             $table->string('name');
             $table->string('email');
             $table->string('password');
+            $table->string('role')->default('user');
             $table->timestamps();
         });
     }
@@ -25,6 +26,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('AuthApi');
+        Schema::dropIfExists('auth_webs');
     }
 };
